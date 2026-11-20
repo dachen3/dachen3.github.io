@@ -11,9 +11,12 @@
 - title: Working Experience
   type: time_table
   contents:
-    - title: Lecturer/Assistant Professor
+    - title: Associate Professor
       institution: Department of Computer Science, University of Bath, Bath, UK
-      year: 2022 - present
+      year: 2026 - present
+    - title: Assistant Professor
+      institution: Department of Computer Science, University of Bath, Bath, UK
+      year: 2022 - 2026
 
     - title: Postdoctor Researcher
       institution: Turing Lab & AAIG Lab, Alibaba Group, Beijing, China
